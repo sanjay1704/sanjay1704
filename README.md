@@ -1,26 +1,26 @@
+
 # 👋 Hi, I'm Sanjay K
 
-<h3 align="center">SOFTWARE ENGINEER | JAVA BACKEND | FULL-STACK DEVELOPER</h3>
+<h3 align="center">SOFTWARE ENGINEER | JAVA BACKEND DEVELOPER | FULL-STACK DEVELOPER</h3>
 
 <p align="center">
-  Building scalable applications • Backend Engineering • Full-Stack Development • AI
+  Building scalable applications | Backend Engineering | Full-Stack Development | AI & ML
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sanjay1704&style=for-the-badge&color=blue" />
-</p>
+---
 
 ## 🚀 About Me
 
-- 💻 Passionate about Software Engineering and Problem Solving.
-- ☕ Developing backend applications using Java and Spring Boot.
-- 🌐 Building full-stack applications using React.js.
-- 🗄️ Working with SQL, MySQL, SQLite and NoSQL databases.
-- ☁️ Exploring AWS, Docker and Cloud Technologies.
-- 🤖 Exploring Machine Learning, Deep Learning and Hugging Face.
-- 🎯 Focused on writing clean, efficient and scalable code.
+- 💻 Software Engineer passionate about backend development and problem-solving.
+- ☕ Building backend applications using Java and Spring Boot.
+- 🌐 Developing full-stack applications using React.js.
+- 🗄️ Experienced with MySQL, MongoDB and SQL databases.
+- 🔗 Designing and integrating RESTful APIs.
+- ☁️ Exploring AWS, Docker, CI/CD and Cloud Technologies.
+- 🤖 Exploring Machine Learning, Deep Learning and Generative AI.
+- 🎯 Focused on building scalable, reliable and production-ready applications.
 
-## ⚡ Tech Stack
+## ⚡ Technical Skills
 
 **Programming Languages**
 
@@ -29,13 +29,17 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Backend & Frontend**
+**Backend Development**
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+
+**Frontend Development**
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
 
 **Databases**
 
@@ -60,12 +64,12 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanjay1704&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjay1704&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sanjay1704&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjay1704&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=sanjay1704&theme=tokyonight&hide_border=true" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=sanjay1704&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -86,5 +90,5 @@
 </p>
 
 <p align="center">
-  <i>"Think. Build. Innovate. Repeat."</i>
+  <i>Think. Build. Innovate. Repeat.</i>
 </p>
