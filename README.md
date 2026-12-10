@@ -1,94 +1,84 @@
-# 👋 Hi, I'm Sanjay K
+# Sanjay K
 
-<h3 align="center">SOFTWARE ENGINEER | JAVA BACKEND | FULL-STACK DEVELOPER</h3>
+### Software Engineer | Java Backend Developer | Full-Stack Developer
 
-<p align="center">
-  Building scalable applications • Backend Engineering • Full-Stack Development • AI
-</p>
+I am a Software Engineer passionate about designing and developing reliable, scalable, and efficient software applications. I enjoy solving technical problems, building backend systems, and creating meaningful applications.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sanjay1704&style=for-the-badge&color=blue" />
-</p>
+---
 
-## 🚀 About Me
+### About Me
 
+- Working with Java and Spring Boot to develop backend applications.
+- Building modern web applications using React.js.
+- Developing RESTful APIs and working with database management.
+- Interested in backend architecture, system design, and scalable applications.
+- Exploring Artificial Intelligence, Machine Learning, and cloud technologies.
+- Continuously learning and improving my software engineering skills.
 
-- 💻 Passionate about Software Engineering and Problem Solving.
-- ☕ Developing backend applications using Java and Spring Boot.
-- 🌐 Building full-stack applications using React.js.
-- 🗄️ Working with SQL, MySQL, SQLite and NoSQL databases.
-- ☁️ Exploring AWS, Docker and Cloud Technologies.
-- 🤖 Exploring Machine Learning, Deep Learning and Hugging Face.
-- 🎯 Focused on writing clean, efficient and scalable code.
+---
 
-## ⚡ Tech Stack
+### Technical Skills
 
-**Programming Languages**
+**Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**Backend & Frontend**
+**Backend Development**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-009688?style=flat-square)
+
+**Frontend Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 **Databases**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Cloud & DevOps**
+**Tools & Technologies**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
 **AI & Machine Learning**
 
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
 ---
 
-## 📊 GitHub Statistics
+### GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanjay1704&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjay1704&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sanjay1704&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjay1704&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=sanjay1704&theme=tokyonight&hide_border=true" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=sanjay1704&theme=github-dark-blue&hide_border=true" />
 </p>
 
 ---
 
-## 🤝 Connect With Me
+### Connect With Me
+
+- **GitHub:** https://github.com/sanjay1704
+- **LinkedIn:** https://www.linkedin.com/in/sanjay-k-221534364/
+
+---
 
 <p align="center">
-  <a href="https://github.com/sanjay1704">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/sanjay-k-221534364/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <i>Building better software, one line at a time.</i>
 </p>
-
-<p align="center">
-  <b>Open to Software Engineering Opportunities and Collaborations.</b>
-</p>
-
-<p align="center">
-  <i>"Think. Build. Innovate. Repeat."</i>
-</p>
-
-
-my git make a  good profile view count no need
