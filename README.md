@@ -1,107 +1,92 @@
-![Sanjay K - Software Engineer](https://capsule-render.vercel.app/api?type=rect&color=0:101B35,100:2563EB&height=190&section=header&text=Sanjay%20K&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%7C%20JAVA%20BACKEND%20DEVELOPER&descSize=16&descAlignY=68)
+# 👋 Hi, I'm Sanjay K
 
-# Engineering solutions. Building possibilities.
+<h3 align="center">SOFTWARE ENGINEER | JAVA BACKEND | FULL-STACK DEVELOPER</h3>
 
-Software Engineer passionate about backend engineering, full-stack development, and building reliable applications.
+<p align="center">
+  Building scalable applications • Backend Engineering • Full-Stack Development • AI
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-sanjay1704-181717?style=flat-square&logo=github)](https://github.com/sanjay1704) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sanjay-k-221534364/)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sanjay1704&style=for-the-badge&color=blue" />
+</p>
 
----
+## 🚀 About Me
 
-## About Me
 
-- Developing backend applications using **Java and Spring Boot**.
-- Building modern web applications using **React.js**.
-- Designing and integrating RESTful APIs.
-- Working with SQL and NoSQL databases.
-- Interested in system design, backend architecture, and scalable applications.
-- Exploring AWS, Docker, Artificial Intelligence, and Machine Learning.
+- 💻 Passionate about Software Engineering and Problem Solving.
+- ☕ Developing backend applications using Java and Spring Boot.
+- 🌐 Building full-stack applications using React.js.
+- 🗄️ Working with SQL, MySQL, SQLite and NoSQL databases.
+- ☁️ Exploring AWS, Docker and Cloud Technologies.
+- 🤖 Exploring Machine Learning, Deep Learning and Hugging Face.
+- 🎯 Focused on writing clean, efficient and scalable code.
 
----
-
-## Technical Skills
+## ⚡ Tech Stack
 
 **Programming Languages**
 
-![Java](https://skillicons.dev/icons?i=java)
-![C++](https://skillicons.dev/icons?i=cpp)
-![Python](https://skillicons.dev/icons?i=python)
-![JavaScript](https://skillicons.dev/icons?i=js)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Backend Development**
+**Backend & Frontend**
 
-![Spring Boot](https://skillicons.dev/icons?i=spring)
-![Hibernate](https://skillicons.dev/icons?i=hibernate)
-
-`Java` · `Spring Boot` · `Hibernate` · `REST APIs`
-
-**Frontend Development**
-
-![React](https://skillicons.dev/icons?i=react)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
-
-`React.js` · `JavaScript` · `HTML5` · `CSS3`
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
 
 **Databases**
 
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
-![SQLite](https://skillicons.dev/icons?i=sqlite)
-
-`MySQL` · `MongoDB` · `SQLite`
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 **Cloud & DevOps**
 
-![AWS](https://skillicons.dev/icons?i=aws)
-![Docker](https://skillicons.dev/icons?i=docker)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Linux](https://skillicons.dev/icons?i=linux)
-
-`AWS` · `Docker` · `Git` · `GitHub` · `Linux`
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 **AI & Machine Learning**
 
-![TensorFlow](https://skillicons.dev/icons?i=tensorflow)
-![OpenCV](https://skillicons.dev/icons?i=opencv)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
-`TensorFlow` · `OpenCV` · `Hugging Face` · `Machine Learning`
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
 ---
 
-## GitHub Activity
-
----
-
-<h2 align="center">GitHub Activity</h2>
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sanjay1704&theme=tokyonight&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" alt="GitHub Contribution Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sanjay1704&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjay1704&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=sanjay1704&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## Currently Exploring
+## 🤝 Connect With Me
 
-- Advanced Java and Spring Boot.
-- Backend architecture and system design.
-- Database optimization and API performance.
-- Cloud infrastructure and containerization.
-- AI-powered software applications.
+<p align="center">
+  <a href="https://github.com/sanjay1704">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/sanjay-k-221534364/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
----
+<p align="center">
+  <b>Open to Software Engineering Opportunities and Collaborations.</b>
+</p>
 
-## Let's Connect
+<p align="center">
+  <i>"Think. Build. Innovate. Repeat."</i>
+</p>
 
-I'm always interested in learning, collaborating, and building meaningful software solutions.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sanjay1704) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjay-k-221534364/)
-
----
-
-*Think. Engineer. Innovate.*
-
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:101B35&height=8&section=footer)
