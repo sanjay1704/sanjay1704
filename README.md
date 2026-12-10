@@ -74,7 +74,13 @@ Software Engineer passionate about backend engineering, full-stack development, 
 
 ## GitHub Activity
 
-![GitHub Streak](https://streak-stats.demolab.com?user=sanjay1704&theme=tokyonight&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA)
+---
+
+<h2 align="center">GitHub Activity</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sanjay1704&theme=tokyonight&hide_border=true&background=0D1117&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
