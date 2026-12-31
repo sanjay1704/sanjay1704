@@ -3,6 +3,7 @@
 
 <div align="center">
 
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:2563eb,100:06b6d4&height=250&section=header&text=SANJAY%20K&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=17"/>
 
 <!-- ==================== NEW YEAR 2027 ==================== -->
