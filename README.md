@@ -1,119 +1,135 @@
 
-<!-- ==================== HEADER ==================== -->
+<!-- ==================== PROFILE HEADER ==================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:2563eb,100:06b6d4&height=240&section=header&text=SANJAY%20K&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20Developer&descAlignY=60&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:2563eb,100:06b6d4&height=250&section=header&text=SANJAY%20K&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=17"/>
 
-<!-- NEW YEAR SPECIAL -->
+<!-- ==================== NEW YEAR 2027 ==================== -->
 
-<h1>🎆 HAPPY NEW YEAR 2027 🎆</h1>
+<h1>🎆 Happy New Year 2027 🎆</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Welcome+to+2027!;New+Year.+New+Goals.+New+Possibilities.;365+Days+to+Build+Something+Great.;Let's+Code+the+Future!" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Welcome+to+2027!;New+Year.+New+Goals.+New+Possibilities.;Dream+Bigger.+Build+Smarter.+Code+Better.;365+Days+of+Innovation!" />
 
 <p>
-  <b>2027 — Dream Bigger. Build Smarter. Code Better.</b>
+  <b>New Beginnings • Bigger Dreams • Infinite Possibilities</b>
 </p>
 
-<img src="https://img.shields.io/badge/2027-NEW%20BEGINNING-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-22C55E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/2027-THE_YEAR_OF_INNOVATION-0891B2?style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Software+Engineer;Java+%26+Spring+Boot+Developer;Full+Stack+Developer;AI+%26+Cloud+Technology+Enthusiast;Turning+Ideas+Into+Scalable+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Software+Engineer;Java+%26+Spring+Boot+Developer;Full+Stack+Developer;AI+%26+Cloud+Technology+Enthusiast;Building+Scalable+Digital+Solutions" />
 
 <br/>
 
 <a href="https://github.com/sanjay1704">
-<img src="https://img.shields.io/badge/GitHub-Sanjay1704-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/sanjay-k-221534364/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sanjay1704&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=sanjay1704&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS"/>
+
 <img src="https://img.shields.io/github/followers/sanjay1704?style=for-the-badge&logo=github&label=FOLLOWERS&color=2563eb"/>
 
 </div>
 
 ---
 
-<!-- ==================== ABOUT ME ==================== -->
+<!-- ==================== DEVELOPER IDENTITY ==================== -->
 
-## 👨‍💻 01 / Developer Identity
+## 👨‍💻 Developer Identity
 
-```java
-public class SanjayK {
+<table>
+<tr>
+<td width="65%" valign="top">
 
-    String role = "Software Engineer";
-    String specialization = "Java Backend & Full Stack";
+### Hey there! I'm Sanjay K 👋
 
-    String[] languages = {
-        "Java", "C++", "Python", "JavaScript"
-    };
+I'm a passionate **Software Engineer** with a strong interest in backend engineering, full-stack development and intelligent software systems.
 
-    String[] engineeringFocus = {
-        "Backend Engineering",
-        "REST API Development",
-        "Scalable Applications",
-        "Full Stack Development",
-        "Artificial Intelligence",
-        "Cloud Computing"
-    };
+I enjoy transforming complex problems into simple, efficient and scalable digital solutions.
 
-    String currentMission =
-        "Build technology that solves real-world problems";
+My primary focus is developing robust backend applications using **Java and Spring Boot**, integrating modern frontend technologies and exploring the possibilities of Artificial Intelligence and Cloud Computing.
 
-    int currentYear = 2027;
+**My Engineering Philosophy**
 
-    boolean openToOpportunities = true;
-    boolean keepLearning = true;
+> Write clean code. Build reliable systems. Never stop learning.
 
-    public void developerLife() {
-        while (keepLearning) {
-            learn();
-            build();
-            innovate();
-            improve();
-        }
-    }
-}
+</td>
+<td width="35%" align="center">
+
+<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Coding"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING_%26_BUILDING-22C55E?style=flat-square"/>
+
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE_ENGINEERING-2563EB?style=flat-square"/>
+
+</td>
+</tr>
+</table>
+
+```yaml
+Developer:
+  Name: Sanjay K
+  Role: Software Engineer
+  Specialization: Java Backend & Full Stack Development
+
+  Languages:
+    - Java
+    - C++
+    - Python
+    - JavaScript
+
+  Interests:
+    - Backend Engineering
+    - Artificial Intelligence
+    - Cloud Computing
+    - Software Architecture
+
+  Mission: Transform ideas into scalable digital solutions
+  Mindset: Learn, Build, Innovate, Repeat
+  Availability: Open to Opportunities & Collaborations
 ```
-
-<div align="center">
-
-> **"Great software is not just written. It is engineered."**
-
-</div>
 
 ---
 
-<!-- ==================== ENGINEERING FOCUS ==================== -->
+<!-- ==================== ENGINEERING EXPERTISE ==================== -->
 
-## ⚡ 02 / Engineering Focus
+## ⚡ Engineering Expertise
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ☕ Backend Engineering
+<h3>☕ Backend Engineering</h3>
+
+<img src="https://skillicons.dev/icons?i=java,spring&theme=dark"/>
 
 - Java & Spring Boot
 - RESTful API Development
+- Backend Architecture
 - Database Integration
-- Scalable Backend Systems
-- Clean Architecture
+- Scalable Applications
 
 </td>
 <td width="50%" valign="top">
 
-### 🌐 Full Stack Development
+<h3>🌐 Full Stack Development</h3>
 
-- React.js Applications
-- Responsive Web Interfaces
+<img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark"/>
+
+- Modern Web Applications
+- Responsive User Interfaces
 - Frontend & Backend Integration
+- Dynamic Web Experiences
 - Database-driven Applications
 
 </td>
@@ -122,22 +138,28 @@ public class SanjayK {
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Artificial Intelligence
+<h3>🤖 Artificial Intelligence</h3>
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark"/>
 
 - Machine Learning
 - Deep Learning
 - Hugging Face
 - AI-powered Applications
+- Intelligent Software Solutions
 
 </td>
 <td width="50%" valign="top">
 
-### ☁️ Cloud & DevOps
+<h3>☁️ Cloud & DevOps</h3>
 
-- Docker Containers
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github&theme=dark"/>
+
 - AWS Cloud Technologies
-- Git & GitHub
+- Docker Containerization
 - Application Deployment
+- Version Control
+- Exploring CI/CD Pipelines
 
 </td>
 </tr>
@@ -145,9 +167,9 @@ public class SanjayK {
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+<!-- ==================== TECHNOLOGY STACK ==================== -->
 
-## 🛠️ 03 / Technology Arsenal
+## 🛠️ Technology Stack
 
 <div align="center">
 
@@ -155,33 +177,57 @@ public class SanjayK {
 
 <img src="https://skillicons.dev/icons?i=java,cpp,python,js&theme=dark"/>
 
+<br/>
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+
 ### Backend & Frontend
 
 <img src="https://skillicons.dev/icons?i=spring,react,html,css&theme=dark"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/REST_API-009688?style=flat-square"/>
 
-### Database Technologies
+### Database Management
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite&theme=dark"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
 
 ### Cloud, DevOps & Version Control
 
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github&theme=dark"/>
 
-### AI & Machine Learning
+<br/>
 
-<img src="https://skillicons.dev/icons?i=py,tensorflow&theme=dark"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 
-<br/><br/>
+### Artificial Intelligence & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark"/>
+
+<br/>
 
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+
 <img src="https://img.shields.io/badge/Machine_Learning-2563EB?style=for-the-badge"/>
+
 <img src="https://img.shields.io/badge/Deep_Learning-7C3AED?style=for-the-badge"/>
 
-### Development Environment
+### Developer Tools
 
 <img src="https://skillicons.dev/icons?i=vscode,idea,postman&theme=dark"/>
 
@@ -189,38 +235,76 @@ public class SanjayK {
 
 ---
 
-<!-- ==================== 2027 ROADMAP ==================== -->
+<!-- ==================== VISION 2027 ==================== -->
 
-## 🎯 04 / Mission 2027
+## 🎯 Vision 2027
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=2027+Engineering+Roadmap;Learn.+Build.+Deploy.+Repeat." />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=23&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=The+Future+Starts+Here.;Engineering+Beyond+Limits.;Learn.+Create.+Deploy.+Innovate." />
 
 </div>
 
-| Mission | Target |
-|:---|:---|
-| ☕ Backend Engineering | Advanced Java & Spring Boot |
-| 🏗️ System Design | Scalable Application Architecture |
-| 🔐 Security | Secure APIs & Authentication |
-| ☁️ Cloud Computing | AWS & Cloud Deployment |
-| 🐳 DevOps | Docker & CI/CD Pipelines |
-| 🤖 Artificial Intelligence | Intelligent Full Stack Applications |
-| 🌍 Open Source | Meaningful Contributions |
-| 🚀 Career | Software Engineering Excellence |
+<table>
+<tr>
+<td align="center" width="33%">
+
+### ☕ Backend
+
+Advanced Java, Spring Boot and scalable backend architecture.
+
+</td>
+<td align="center" width="33%">
+
+### 🏗️ System Design
+
+Design efficient, reliable and maintainable software systems.
+
+</td>
+<td align="center" width="33%">
+
+### 🔐 Security
+
+Explore secure APIs, authentication and authorization.
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### ☁️ Cloud
+
+Expand knowledge in AWS and cloud-native applications.
+
+</td>
+<td align="center">
+
+### 🤖 Intelligence
+
+Integrate AI and machine learning into real-world applications.
+
+</td>
+<td align="center">
+
+### 🚀 Innovation
+
+Build meaningful projects and contribute to open-source software.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-**The goal is not to write more code. The goal is to build better systems.**
+**2027 is not just another year. It's another opportunity to create something extraordinary.**
 
 </div>
 
 ---
 
-<!-- ==================== GITHUB ANALYTICS ==================== -->
+<!-- ==================== GITHUB STATISTICS ==================== -->
 
-## 📊 05 / Engineering Analytics
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -236,60 +320,50 @@ public class SanjayK {
 
 ---
 
-<!-- ==================== CONTRIBUTION GRAPH ==================== -->
-
-## 📈 06 / Development Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanjay1704&bg_color=0d1117&color=38bdf8&line=22d3ee&point=ffffff&area=true&hide_border=true&custom_title=Engineering%20Activity%20Timeline"/>
-
-</div>
-
----
-
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
-
-## 🐍 07 / Contribution Matrix
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanjay1704/sanjay1704/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanjay1704/sanjay1704/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sanjay1704/sanjay1704/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
-
----
-
 <!-- ==================== CONNECT ==================== -->
 
-## 🤝 08 / Let's Build Something Extraordinary
+## 🤝 Let's Build Something Extraordinary
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Great+Ideas+Start+with+a+Conversation.;Let's+Connect.+Collaborate.+Create." />
+
 <p>
-Open to software engineering opportunities, innovative projects,
-open-source contributions and meaningful collaborations.
+  Open to Software Engineering Opportunities,
+  Innovative Projects, Open Source Contributions
+  and Meaningful Collaborations.
 </p>
 
 <a href="https://github.com/sanjay1704">
-<img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/sanjay-k-221534364/">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Think.+Build.+Innovate.+Repeat.;The+Future+Is+Written+In+Code.;Make+2027+Your+Best+Year!" />
+---
 
-<h3>🎉 Wishing Everyone a Successful & Innovative 2027! 🎉</h3>
+<!-- ==================== NEW YEAR WISHES ==================== -->
 
-<sub>DESIGNED FOR THE FUTURE • POWERED BY CURIOSITY</sub>
+<h2>✨ Here's to an Extraordinary 2027 ✨</h2>
+
+<p>
+  May this year bring new opportunities, innovative ideas,
+  successful projects and endless growth.
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Think.+Build.+Innovate.+Repeat.;Success+Starts+with+a+Single+Line+of+Code.;The+Future+is+Written+in+Code.;Happy+New+Year+2027!" />
+
+<br/>
+
+<b>ENGINEERING THE FUTURE • POWERED BY CURIOSITY</b>
+
+<br/><br/>
+
+<sub>Designed with Passion by Sanjay K © 2027</sub>
 
 </div>
 
