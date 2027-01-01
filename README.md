@@ -8,6 +8,7 @@
 
 <!-- ==================== NEW YEAR 2027 ==================== -->
 
+
 <h1>🎆 Happy New Year 2027 🎆</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Welcome+to+2027!;New+Year.+New+Goals.+New+Possibilities.;Dream+Bigger.+Build+Smarter.+Code+Better.;365+Days+of+Innovation!" />
